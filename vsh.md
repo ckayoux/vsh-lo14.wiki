@@ -113,7 +113,6 @@ Navigue dans une archive présente sur un serveur distant
 		+ `cd \dossier\` : déplacement par chemin absolu
 		+ `cd ..` : aller au dossier parent, s'il existe
 		+ `cd sous-dossier` :  déplacement par chemin relatif
-		+ ` cd '\dossier avec des espaces\'` : single quotes `'` requises
 		+ La cible ne peut être un fichier
 	+ `ls` : lister le contenu d'un répertoire
 		+ `ls` : lister le contenu du répertoire courant
@@ -160,7 +159,7 @@ Navigue dans une archive présente sur un serveur distant
 	+ `ls -al`
 	+ `cd \`
 	+ `rm test1`
-	+ `cd '\dossier avec espaces\'`
+	+ `cd \dossier avec espaces\`
 	+ `pwd`
 	+ `dc`
 
