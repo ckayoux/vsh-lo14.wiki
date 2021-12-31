@@ -157,9 +157,9 @@ Navigue dans une archive présente sur un serveur distant
 	+ `ls`
 	+ `ls -al`
 	+ `rm .titi-caché.txt`
-	+ `ls -l`
+	+ `ls -al`
 	+ `cd \`
-	+ `rm .\test1`
+	+ `rm test1`
 	+ `cd '\dossier avec espaces\'`
 	+ `pwd`
 	+ `dc`
