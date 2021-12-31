@@ -159,8 +159,10 @@ Navigue dans une archive présente sur un serveur distant
 	+ `ls -al`
 	+ `cd \`
 	+ `rm test1`
-	+ `cd \dossier avec espaces\`
-	+ `pwd`
+	+ cd ..
+	+ cd totos
+	+ cat toto1.txt
+	+ cat toto19.txt
 	+ `dc`
 
 + Il est interdit de parcourir une archive déjà en train d'être parcourue ou extraite (exclusion mutuelle)
