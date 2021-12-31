@@ -165,6 +165,11 @@ Navigue dans une archive présente sur un serveur distant
 	+ cat toto1.txt
 	+ cat toto19.txt
 	+ cat toto1.txt toto2.txt toto3.txt
+	+ cd \
+	+ ls -a
+	+ cat .fichier_discret
+	+ touch .dossier_discret/fichier_bien_planqué
+	+ ls .dossier_discret/
 	+ `dc`
 
 + Il est interdit de parcourir une archive déjà en train d'être parcourue ou extraite (exclusion mutuelle)
