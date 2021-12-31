@@ -136,6 +136,7 @@ Navigue dans une archive présente sur un serveur distant
 		+ aliases : `dc | disconnect | exit`
 			
 + Exemple : `vsh -browse 93.10.66.136 9990 toto`
+	+ `pwd`
 	+ `cd \dossier`
 	+ `ls`
 	+ `cd sous-dossier`
@@ -154,7 +155,7 @@ Navigue dans une archive présente sur un serveur distant
 	+ `touch titi.txt`
 	+ `touch .titi-caché.txt`
 	+ `ls`
-	+ `ls -l`
+	+ `ls -al`
 	+ `rm .titi-caché.txt`
 	+ `ls -l`
 	+ `cd \`
