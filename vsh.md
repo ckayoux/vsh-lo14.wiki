@@ -32,9 +32,9 @@
 </summary>
 
 Le serveur se tient prêt à recevoir des connexions clientes et à traiter leurs commandes.
-+ Usage : `vsh -listen <port...>`
++ Usage : `vsh -listen <(port|plage-de-ports)...>`
 + Pour arrêter l'écoute : `stop` ou `^C`
-+ Exemple : `vsh -listen 9990 9991 9992`
++ Exemple : `vsh -listen 9990 9991-9998 9999`
 + Ports réservés (`< 1023`) inutilisables
 + Ignore ports invalides
 </details>
