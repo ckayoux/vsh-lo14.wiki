@@ -161,8 +161,10 @@ Navigue dans une archive présente sur un serveur distant
 	+ `rm test1`
 	+ cd ..
 	+ cd totos
+	+ ls
 	+ cat toto1.txt
 	+ cat toto19.txt
+	+ cat toto1.txt toto2.txt toto3.txt
 	+ `dc`
 
 + Il est interdit de parcourir une archive déjà en train d'être parcourue ou extraite (exclusion mutuelle)
