@@ -1,26 +1,45 @@
+<details>
+<summary>
 
-# `vsh`
+##  Introduction
 
-## Introduction
+</summary>
 
-+ Outil de gestion d'archives orienté client / serveur
-+ Intégralement écrit en `bash`
-+ Utilise `netcat` pour la communication entre deux hôtes
-+ Un même script pour le client et pour le serveur : `vsh.sh`
+* Outil de gestion d'archives orienté client / serveur
+* Intégralement écrit en `bash`
+* Utilise `netcat` pour la communication entre deux hôtes
+* Un même script pour le client et pour le serveur : `vsh.sh`
+
+</details>
+<details>
+<summary>
 
 ## Fonctionnalités
 
+</summary>
+<details>
+<summary>
+
 ### Côté serveur
-+ **Ecoute sur un ou plusieurs ports**
+
+</summary>
+
+* **Ecoute sur un ou plusieurs ports**
 Le serveur se tient prêt à recevoir des connexions clientes et à traiter leurs commandes.
 	+ Usage : `vsh -listen <port...>`
 	+ Pour arrêter l'écoute : `stop` ou `^C`
 	+ Exemple : `vsh -listen 9990 9991 9992`
 	+ Ports réservés (`< 1023`) inutilisables
 	+ Ignore ports invalides
+</details>
 
+<details>
+<summary>
 
 ### Côté client
+
+</summary>
+
 + **Connexion au serveur**
 Réalisée automatiquement à l'exécution d'une commande client.
 	+ Exemple : `vsh -list localhost 9990`
@@ -126,3 +145,5 @@ Restitue dans le répertoire de travail l'arborescence contenue dans une archive
 		+ Exemple : lancer dans deux émulateurs de terminaux différents :
 			+  `vsh -browse 93.10.66.136 9990 toto`
 			+  `vsh -extract 93.10.66.136 9990 toto`
+
+</details>
